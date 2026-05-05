@@ -11,6 +11,7 @@ Holmic monitors your Lark M2 on Windows and warns you when the wrong input is se
 ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?style=flat-square&logo=windows)
 ![Status](https://img.shields.io/badge/Linux-soon-555?style=flat-square)
 ![Status](https://img.shields.io/badge/macOS-soon-555?style=flat-square)
+<a href="https://www.producthunt.com/products/holmic?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-holmic" target="_blank" rel="noopener noreferrer"><img alt="Holmic - Companion app for your Hollyland Lark M2 mic on any PC. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1138793&amp;theme=light&amp;t=1777981922926"></a>
 
 ![Holmic — wrong input detected](uploads/screenshot-wrong-input.png)
 
